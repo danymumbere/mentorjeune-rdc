@@ -4,7 +4,7 @@
     <button id="nav-favoris" data-feature="navigation-app">Favoris</button>
 </nav>
 
-<section id="section-accueil" class="active">
+<section id="section-accueil" data-feature="navigation-app" class="active">
     <h1>Bienvenue sur MentorJeune RDC</h1>
     <p>Votre guide quotidien pour naviguer dans les défis de la jeunesse.</p>
 </section>
@@ -18,12 +18,12 @@
 
 <section id="section-favoris" data-feature="navigation-app">
     <h2>Vos plans favoris</h2>
-    <div id="container-favoris"></div>
+    <div id="container-favoris" data-feature="navigation-app"></div>
 </section>
 
 <section id="section-lecteur" data-feature="affichage-plan">
     <div id="progression-bar" data-feature="compteur-progression"></div>
-    <div id="lecteur-contenu"></div>
+    <div id="lecteur-contenu" data-feature="affichage-plan"></div>
     <button id="btn-partage-wa" data-feature="partage-whatsapp">Partager sur WhatsApp</button>
     <button id="btn-copier" data-feature="copie-presse-papier">Copier le texte</button>
     <button id="btn-save" data-feature="sauvegarde-locale">Ajouter aux favoris</button>
